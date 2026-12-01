@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Booking | Doggie Hugs Hotel, Los Angeles</title>
+  <meta name="description" content="Book a cage-free stay or day care for your small dog at Doggie Hugs Hotel, 2311 Alsace Avenue, Los Angeles. Call or WhatsApp +1 (310) 962-5008.">
+  <link rel="canonical" href="https://doggiehugshotel.com/contact.html">
+  <meta property="og:title" content="Contact &amp; Booking | Doggie Hugs Hotel, Los Angeles">
+  <meta property="og:description" content="Book a cage-free stay or day care for your small dog at Doggie Hugs Hotel, 2311 Alsace Avenue, Los Angeles. Call or WhatsApp +1 (310) 962-5008.">
+  <meta name="theme-color" content="#f8f4ee">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261031u">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="Doggie Hugs Hotel — home">
+        <img class="logo__mark" src="images/logo.png" alt="" width="50" height="50">
+        <span class="logo__text"><span class="logo__name">Doggie Hugs</span><span class="logo__tag">Hotel &middot; Los Angeles</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="pricing.html" data-modal="rates">Pricing</a></li>
+          <li><a class="nav__link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav__link" href="about.html" data-modal="about">About</a></li>
+          <li><a class="nav__link" href="contact.html" data-modal="contact" aria-current="page">Contact</a></li>
+        </ul>
+        <a class="btn" href="contact.html#booking" data-modal="booking">Book a Stay</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero--editorial">
+      <div class="container ed-hero">
+        <div class="ed-hero__text reveal">
+          <span class="eyebrow">Get in Touch</span>
+          <h1>Their perfect stay is <em>a message away</em></h1>
+          <p>Send a reservation request, call or message us on WhatsApp. Noemi will answer all your questions and confirm availability shortly.</p>
+        </div>
+        <figure class="ed-hero__media reveal" style="--delay: .15s">
+          <div class="ed-hero__photo">
+            <img src="images/noemi-friends.jpg" alt="Noemi with two clients and their little dogs in front of the house" width="1050" height="1400" fetchpriority="high" style="object-position: center 32%">
+          </div>
+          <figcaption>Welcome to the family <span>&middot; Doggie Hugs Hotel, Los Angeles</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Booking and contact details">
+      <div class="container contact-layout">
+
+        <!-- ============ BOOKING FORM ============ -->
+        <!-- On submit, the request opens in WhatsApp pre-written for Noemi (see js/main.js) -->
+        <form class="form reveal" id="booking" novalidate aria-labelledby="form-title">
+          <h2 id="form-title">Request a <em>reservation</em></h2>
+          <p style="color: var(--color-muted)">Fields marked <span style="color: var(--color-accent)">*</span> are required.</p>
+
+          <div class="form__grid">
+            <div class="field field--full">
+              <label for="owner-name">Owner's full name <span class="req" aria-hidden="true">*</span></label>
+              <input id="owner-name" name="owner_name" type="text" autocomplete="name" required aria-describedby="owner-name-error">
+              <span class="field__error" id="owner-name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+              <span class="field__error" id="email-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone <span class="req" aria-hidden="true">*</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-error">
+              <span class="field__error" id="phone-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="dog-name">Dog's name <span class="req" aria-hidden="true">*</span></label>
+              <input id="dog-name" name="dog_name" type="text" required aria-describedby="dog-name-error">
+              <span class="field__error" id="dog-name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="breed">Breed <span class="req" aria-hidden="true">*</span></label>
+              <select id="breed" name="breed" required aria-describedby="breed-error">
+                <option value="">Select a breed</option>
+                <option>Chihuahua</option>
+                <option>Pomeranian</option>
+                <option>Maltese</option>
+                <option>Yorkshire Terrier</option>
+                <option>Shih Tzu</option>
+                <option>Cavalier King Charles Spaniel</option>
+                <option>French Bulldog</option>
+                <option>Toy or Miniature Poodle</option>
+                <option>Poodle mix (small)</option>
+                <option>Bichon Fris&eacute;</option>
+                <option>Havanese</option>
+                <option>Papillon</option>
+                <option>Pug</option>
+                <option>Other small breed</option>
+              </select>
+              <span class="field__error" id="breed-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="weight">Weight (lbs) <span class="req" aria-hidden="true">*</span></label>
+              <input id="weight" name="weight" type="number" inputmode="decimal" min="1" max="60" step="0.1" required aria-describedby="weight-hint weight-error">
+              <span class="field__hint" id="weight-hint">We welcome dogs under 20 lbs.</span>
+              <span class="field__error" id="weight-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="package">Type of stay</label>
+              <select id="package" name="package">
+                <option value="">Not sure yet</option>
+                <option>Day care: half day ($35)</option>
+                <option>Day care: full day ($45)</option>
+                <option>Overnight stay ($70 / 24h)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="check-in">Check-in date <span class="req" aria-hidden="true">*</span></label>
+              <input id="check-in" name="check_in" type="date" required aria-describedby="check-in-error">
+              <span class="field__error" id="check-in-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="check-out">Check-out date <span class="req" aria-hidden="true">*</span></label>
+              <input id="check-out" name="check_out" type="date" required aria-describedby="check-out-error">
+              <span class="field__error" id="check-out-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field field--full">
+              <label for="special-needs">Special needs</label>
+              <textarea id="special-needs" name="special_needs" rows="3" placeholder="Allergies, medications, diet, anxieties, favorite routines&hellip;"></textarea>
+            </div>
+
+            <div class="field field--full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Anything else you'd like Noemi to know"></textarea>
+            </div>
+
+            <div class="field--full">
+              <label class="form__consent" for="consent">
+                <input id="consent" name="consent" type="checkbox" required aria-describedby="consent-error">
+                <span>I confirm my dog is under 20 lbs, house trained, neutered/spayed and vaccinated, and I agree to be contacted by Doggie Hugs Hotel about this request.</span>
+              </label>
+              <span class="field__error" id="consent-error" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form__actions">
+            <button class="btn btn--gold" type="submit">Send My Request</button>
+            <p class="form__note">Your request opens in WhatsApp, ready to send to Noemi.</p>
+          </div>
+          <p class="form__status" role="status" aria-live="polite" hidden></p>
+        </form>
+
+        <!-- ============ CONTACT DETAILS ============ -->
+        <aside class="contact-details reveal" aria-labelledby="details-title">
+          <span class="eyebrow">Visit Us</span>
+          <h3 id="details-title">We'd love to <em>hear from you</em></h3>
+          <p style="color: var(--color-muted)">Prefer to talk? Call or send a WhatsApp message anytime during opening hours.</p>
+
+          <ul class="contact-list">
+            <li><span>Address</span><a href="https://maps.app.goo.gl/L4CXHqV7vnA52EyK6">2311 Alsace Avenue<br>Los Angeles, CA 90016</a></li>
+            <li><span>Phone</span><a href="tel:+13109625008">+1 (310) 962-5008</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.link/6jm6ac">Send us a message</a></li>
+            <li><span>Hours</span>Monday &ndash; Saturday: 7am &ndash; 7pm<br>Sunday: 8am &ndash; 6pm</li>
+            <li><span>Before the first stay</span><a href="documents/pet-stay-application.pdf" download="Doggie-Hugs-Pet-Stay-Application.pdf">Pet Stay Application (PDF)</a><br><a href="documents/pet-care-schedule.pdf" download="Doggie-Hugs-Pet-Care-Schedule.pdf">Pet Care Schedule (PDF)</a></li>
+          </ul>
+
+          <div class="map">
+            <iframe title="Map showing Doggie Hugs Hotel, 2311 Alsace Avenue, Los Angeles"
+                    src="https://maps.google.com/maps?q=2311%20Alsace%20Ave%2C%20Los%20Angeles%2C%20CA%2090016&z=15&output=embed"
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <p style="margin-top: 1.25rem"><a class="link-arrow" href="https://ul.waze.com/ul?place=ChIJQTh0X3e5woARVv9otgJZl3o&amp;ll=34.03599610%2C-118.35407550&amp;navigate=yes">Open in Waze</a></p>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ INSTAGRAM ============ -->
+  <section class="insta" aria-labelledby="insta-title">
+    <div class="container insta__head reveal">
+      <span class="eyebrow">Life at Doggie Hugs</span>
+      <h2 id="insta-title">Follow their <em>stays</em></h2>
+      <a href="https://www.instagram.com/doggiehugshotel/">@doggiehugshotel</a>
+    </div>
+    <div class="insta__grid">
+      <a href="https://www.instagram.com/doggiehugshotel/" aria-label="Instagram photo 1"><img src="images/gallery-01.jpg" alt="" width="500" height="500" loading="lazy"></a>
+      <a href="https://www.instagram.com/doggiehugshotel/" aria-label="Instagram photo 2"><img src="images/gallery-02.jpg" alt="" width="500" height="500" loading="lazy"></a>
+      <a href="https://www.instagram.com/doggiehugshotel/" aria-label="Instagram photo 3"><img src="images/gallery-07.jpg" alt="" width="500" height="500" loading="lazy"></a>
+      <a href="https://www.instagram.com/doggiehugshotel/" aria-label="Instagram photo 4"><img src="images/gallery-08.jpg" alt="" width="500" height="500" loading="lazy"></a>
+      <a href="https://www.instagram.com/doggiehugshotel/" aria-label="Instagram photo 5"><img src="images/gallery-10.jpg" alt="" width="500" height="500" loading="lazy"></a>
+      <a href="https://www.instagram.com/doggiehugshotel/" aria-label="Instagram photo 6"><img src="images/gallery-11.jpg" alt="" width="500" height="500" loading="lazy"></a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="footer__logo" href="index.html"><img src="images/logo-hero.png" alt="Doggie Hugs Hotel" width="140" height="113" loading="lazy"></a>
+          <p class="footer__tagline">Where every little guest is family</p>
+          <p>A 100% cage-free home away from home for small dogs under 20 lbs, in Mid City, Los Angeles.</p>
+          <div class="social">
+            <a href="https://www.instagram.com/doggiehugshotel/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zm5.5-4a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg></a>
+            <a href="https://www.facebook.com/doggiehugshotel" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.6V11h3.5l-.5 3.5h-3V22h-4v-7.5H7V11h3V8.3C10 5.5 11.6 4 14.2 4c1.2 0 2.3.1 2.8.2v3.2h-1.9c-.8 0-1.1.4-1.1 1.2z"/></svg></a>
+            <a href="https://wa.link/6jm6ac" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer__links">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html" data-modal="rates">Pricing</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html" data-modal="about">About</a></li>
+            <li><a href="contact.html#booking" data-modal="booking">Book a Stay</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <address style="font-style: normal">
+            2311 Alsace Avenue<br>
+            Los Angeles, CA 90016<br>
+            <a href="tel:+13109625008">+1 (310) 962-5008</a><br>
+            <a href="https://wa.link/6jm6ac">WhatsApp: +1 (310) 962-5008</a>
+          </address>
+          <p style="margin-top: 1rem">Mon &ndash; Sat: 7am &ndash; 7pm<br>Sunday: 8am &ndash; 6pm</p>
+        </div>
+        <div>
+          <h4>Follow Us</h4>
+          <p>Holiday availability, news and happy moments from the house, every day on Instagram.</p>
+          <a class="link-arrow footer__follow" href="https://www.instagram.com/doggiehugshotel/">@doggiehugshotel</a>
+        </div>
+      </div>
+      <p class="footer__wordmark" aria-hidden="true">Doggie Hugs</p>
+      <div class="footer__bottom">
+        <p>Copyright &copy; <span data-year>2026</span> Doggie Hugs Hotel &ndash; All Rights Reserved. Terms and Conditions</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=20261031u" defer></script>
+</body>
+</html>

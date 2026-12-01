@@ -1,0 +1,6 @@
+# Force the two forms to download instead of opening in the browser
+<IfModule mod_headers.c>
+  <FilesMatch "\.pdf$">
+    Header set Content-Disposition "attachment"
+  </FilesMatch>
+</IfModule>
